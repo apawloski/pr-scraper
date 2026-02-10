@@ -1,0 +1,12 @@
+[project]
+name = "caricoos-scraper"
+version = "0.1.0"
+description = "Scraper for CARICOOS Enterococcus beach water quality data"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+scrape-caricoos = "scraper:main"
